@@ -2,7 +2,7 @@ Welcome to the welp wiki!
 
 # Welp Design Documents
 
-[Welp Live]()
+`[Welp Live]()`
 
 + [MVP list](mvp-list)
 + [Schema](schema)
