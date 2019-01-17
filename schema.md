@@ -8,7 +8,10 @@
 | `last_name`       | string    | not null                  |
 | `zipcode`         | integer   | not null                  |
 | `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |         
+| `email`           | string    | not null, indexed, unique |
+| `birthday_month`  | integer   | not null                  |    
+| `birthday_day`    | integer   | not null                  |
+| `birthday_year`   | integer   | not null                  |      
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -16,6 +19,7 @@
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
++ user has_many reviews, reactions, bookmarks
 
 ## `businesses`
 | column name       | data type | details                   |
@@ -25,11 +29,10 @@
 | `zipcode`         | integer   | not null                  |
 | `address`         | string    | not null                  |
 | `phone_number`    | string    | not null                  |
-| `longitude`       | float     | not null                  |
-| `latitude`        | float     | not null                  |
-| `avg_rating`      | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
++ businesses has_many reviews
 
 ## `reviews`
 | column name          | data type | details                        |
@@ -46,6 +49,7 @@
 + `business_id` references `businesses`
 + index on `author_id`
 + index on `business_id`
++ reviews belongs_to users and businesses
   
 ## `reactions`
 | column name       | data type | details                        |
@@ -61,6 +65,7 @@
 + `review_id` references `reviews`
 + index on `[:review_id, :user_id], unique: true`
 + index on `:user_id, unique: true`
++ reactions belong_to users and reviews
 
 ## `Bookmarks`
 | column name       | data type | details                        |
@@ -75,3 +80,4 @@
 + `business_id` references `businesses`
 + index on `[:business_id, :user_id], unique: true`
 + index on `:user_id, unique: true`
++ bookmarks is a join table for users and businesses
