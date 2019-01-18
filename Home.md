@@ -4,11 +4,11 @@ Welcome to the welp wiki!
 
 [Welp Live]()
 
-+ [MVP list](mvp-list)
-+ [Schema](schema)
-+ [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
-+ [Backend routes](backend-routes)
-+ [Christine's Fullstack](backend-routes)
++ [MVP list](MVP-List)
++ [Schema](Schema)
++ [Sample State](Sample-State)
++ [Frontend routes and components](Frontend-Routes)
++ [Backend routes](Backend-Routes)
++ [Christine's Fullstack](Backend-Routes)
 
 
