@@ -28,4 +28,6 @@
 + `POST /api/businesses/:business_id/reviews/:review_id/reaction` - react to a review
 + `DELETE /api/businesses/:business_id/reviews/:review_id/reaction` - delete reaction of a review
 
-Note: 'POST' & 'PATCH' requests for reviews are nested under businesses because you can only create & edit a review only after you select the business you want to review. To 'DELETE' reviews you don't need to find the review via business. Reviews does not include a `GET` route because we will have these routes render the `api/businesses/show.json.jbuilder` view. See [Sample State](sample-state).
+## Note:
++ `POST` & `PATCH` requests for reviews are nested under businesses because you can only create & edit a review only after you select the business you want to review. To `DELETE` reviews you don't need to find the review via business.
++ Reviews does not include a `GET` route because we will have these routes render the `api/businesses/show.json.jbuilder` view. See [Sample State](sample-state).
