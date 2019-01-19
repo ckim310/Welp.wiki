@@ -14,7 +14,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/business`
++ `/business/:businessId`
   + `ReviewIndex`
     + `ReviewIndexItem`
 + `/users/:userId`
