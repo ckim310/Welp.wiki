@@ -9,45 +9,55 @@
         body: "This place has great food and service. Super busy during dinner time on the weekends, make reservations ahead of time.",
         rating: 5,
         authorId: 11,
-        businessId: 3
+        businessId: 3,
+        reactionIds: [1]
       },
       2: {
         id: 2,
         body: "Best boba in the city! Would recommend getting the KFT green milk tea for a hot drink and the grapefruit yogurt for a cold/fruity drink.",
         rating: 4,
         authorId: 25,
-        businessId: 5
+        businessId: 5,
+        reactionIds: [4, 10],
       },
       3: {
         id: 3,
         body: "Came here for lunch on the weekend and the wait was horrible. Once seated, it took forever for our server to come take our order and even longer for the food to come out. When the food came out it was not hot and wasn't anything special. Would no recommend or come again.",
         rating: 1,
         authorId: 11,
-        businessId: 19
+        businessId: 19,
+        reactionId: [2, 5, 7]
       },
       4: {
         id: 4,
         body: "Great brunch spot! Has brunch specials with $1 mimosas and bloody marys from 9 am - 1 pm on Saturdays. Has a big variety of brunch foods from eggs benedict and chicken & waffles. Ordered the chicken & waffles which were yummy and my friends got the eggs benedict and pancakes which they really enjoyed. Will definitely come again for brunch!",
         rating: 5,
         authorId: 8,
-        businessId: 3
+        businessId: 3,
+        reactionIds: [15]
       },
     },
     users: {
       11: {
         id: 11,
         username: "food4lyfe",
-        authoredReviewIds: [1, 3]
+        authoredReviewIds: [1, 3],
+        bookmarkedBusinessIds: [5],
+        reactionIds: [4]
       },
       25: {
         id: 25,
         username: "welping_no_more",
-        authoredReviewIds: [2]
+        authoredReviewIds: [2],
+        bookmarkedBusinessIds: [3],
+        reactionIds: [1, 2, 15]
       },
       8: {
         id: 8,
         username: "welper123",
-        authoredReviewIds: [4]
+        authoredReviewIds: [4],
+        bookmarkedBusinessId: [],
+        reactionIds: [5, 7, 10]
       }
     },
     businesses: {
@@ -66,6 +76,50 @@
         name: "Bad",
         reviewIds: [3]
       }
+    },
+    reactions: {
+      1: {
+        id: 1,
+        reaction: "Useful",
+        reviewId: 1,
+        userId: 25
+      },
+      2: {
+        id: 2,
+        reaction: "Useful",
+        reviewId: 3,
+        userId: 25
+      },
+      4: {
+        id: 4,
+        reaction: "Useful",
+        reviewId: 2,
+        userId: 11
+      },
+      5: {
+        id: 5,
+        reaction: "Useful",
+        reviewId: 3,
+        userId: 8
+      },
+      7: {
+        id: 7,
+        reaction: "Funny",
+        reviewId: 3,
+        userId: 8
+      },
+      10: {
+        id: 10,
+        reaction: "Cool",
+        reviewId: 2,
+        userId: 8
+      },
+      15: {
+        id: 15,
+        reaction: "Cool",
+        reviewId: 4,
+        userId: 25
+      },
     }
   },
   ui: {
