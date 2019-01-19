@@ -19,7 +19,6 @@
 + `POST /api/businesses` - create/add new business page
 
 ### `reviews`
-+ `GET /api/businesses/:business_id/reviews` - returns all reviews for a business (filtered by `data`/`params`)
 + `POST /api/businesses/:business_id/reviews/:id` - creates a review for the business
 + `PATCH /api/businesses/:business_id/reviews/:id` - edit a review
 + `DELETE /api/reviews/:id` - remove a review
