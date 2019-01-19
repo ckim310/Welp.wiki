@@ -42,21 +42,21 @@
         id: 11,
         username: "food4lyfe",
         authoredReviewIds: [1, 3],
-        bookmarkedBusinessIds: [5],
+        bookmarkIds: [1],
         reactionIds: [4]
       },
       25: {
         id: 25,
         username: "welping_no_more",
         authoredReviewIds: [2],
-        bookmarkedBusinessIds: [3],
+        bookmarkIds: [2, 3],
         reactionIds: [1, 2, 15]
       },
       8: {
         id: 8,
         username: "welper123",
         authoredReviewIds: [4],
-        bookmarkedBusinessId: [],
+        bookmarkId: [],
         reactionIds: [5, 7, 10]
       }
     },
@@ -120,7 +120,24 @@
         reviewId: 4,
         userId: 25
       },
-    }
+    },
+    bookmarks: {
+      1: {
+        id: 1,
+        userId: 11,
+        businessId: 5
+      },
+      2: {
+        id: 2,
+        userId: 25,
+        businessId: 3
+      },
+      3: {
+        id: 3,
+        userId: 25,
+        businessId: 19
+      },
+    },
   },
   ui: {
     loading: true/false
