@@ -66,7 +66,7 @@
 + `user_id` references `users`  
 + `review_id` references `reviews`
 + index on `[:user_id, :reaction_type], unique: true`
-+ index on `:user_id, unique: true`
++ index on `:user_id`
 + reactions belong_to users and reviews
 
 ## `Bookmarks`
@@ -81,5 +81,5 @@
 + `user_id` references `users`  
 + `business_id` references `businesses`
 + index on `[:business_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
++ index on `:user_id`
 + bookmarks is a join table for users and businesses
