@@ -29,6 +29,8 @@
 | `zipcode`         | integer   | not null                  |
 | `address`         | string    | not null                  |
 | `phone_number`    | string    | not null                  |
+| `latitude`        | float     | not null                  |
+| `longitude`       | float     | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -55,7 +57,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `reaction`        | string    | not null                       |
+| `reaction_type`   | string    | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `review_id`       | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
@@ -63,7 +65,7 @@
 
 + `user_id` references `users`  
 + `review_id` references `reviews`
-+ index on `[:review_id, :user_id], unique: true`
++ index on `[:user_id, :reaction_type], unique: true`
 + index on `:user_id, unique: true`
 + reactions belong_to users and reviews
 
