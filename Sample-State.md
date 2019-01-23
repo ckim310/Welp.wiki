@@ -143,7 +143,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Invalid email or password"],
     reviewForm: ["Review body/rating cannot be blank"],
   },
   session: { currentUserId: 25 }
