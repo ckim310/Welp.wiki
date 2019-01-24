@@ -40,21 +40,24 @@
     users: {
       11: {
         id: 11,
-        username: "food4lyfe",
+        firstName: "Christine",
+        lastName: "Kim",
         authoredReviewIds: [1, 3],
         bookmarkIds: [1],
         reactionIds: [4]
       },
       25: {
         id: 25,
-        username: "welping_no_more",
+        firstName: "Blake",
+        lastName: "Lively",
         authoredReviewIds: [2],
         bookmarkIds: [2, 3],
         reactionIds: [1, 2, 15]
       },
       8: {
         id: 8,
-        username: "welper123",
+        firstName: "Emma",
+        lastName: "Watson",
         authoredReviewIds: [4],
         bookmarkId: [],
         reactionIds: [5, 7, 10]
