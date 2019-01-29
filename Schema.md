@@ -26,6 +26,8 @@
 | `name`            | string    | not null                  |
 | `zipcode`         | integer   | not null                  |
 | `address`         | string    | not null                  |
+| `city`            | string    | not null                  |
+| `state`           | string    | not null                  |
 | `phone_number`    | string    | not null                  |
 | `latitude`        | float     | not null                  |
 | `longitude`       | float     | not null                  |
