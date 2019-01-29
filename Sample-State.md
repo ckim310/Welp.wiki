@@ -67,16 +67,34 @@
       3: {
         id: 3,
         name: "Clinton St. Bakery",
+        address: "213 Name St.",
+        city: "New York",
+        state: "NY",
+        zipcode: "12345",
+        latitude: 40.123,
+        longitude: -74.231,
         reviewIds: [1, 4]
       },
       5: {
         id: 5,
         name: "Kung Fu Tea",
+        address: "985 Street Dr.",
+        city: "New York",
+        state: "NY",
+        zipcode: "12345",
+        latitude: 43.103,
+        longitude: -74.211,
         reviewIds: [2]
       },
       19: {
         id: 19,
         name: "Bad",
+        address: "653 Avenue Ln.",
+        city: "New York",
+        state: "NY",
+        zipcode: "12345",
+        latitude: 42.123,
+        longitude: -73.987,
         reviewIds: [3]
       }
     },
