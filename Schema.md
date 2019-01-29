@@ -40,7 +40,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | body      | not null                       |
+| `body`               | text      | not null                       |
 | `rating`             | integer   | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `business_id`        | integer   | not null, indexed, foreign key |
@@ -51,6 +51,7 @@
 + `business_id` references `businesses`
 + index on `author_id`
 + index on `business_id`
++ index on `[:author_id, :business_id], unique: true`
 + reviews belongs_to users and businesses
   
 ## `reactions`
