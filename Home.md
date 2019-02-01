@@ -2,7 +2,7 @@ Welcome to the welp wiki!
 
 # Welp Design Documents
 
-[Welp Live]()
+[Welp Live](https://welp-ck.herokuapp.com/#/)
 
 + [MVP list](MVP-List)
 + [Schema](Schema)
